@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guilherme & Bruna | Feliz Dia dos Namorados ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="amor.css">
+</head>
+<body>
+
+    <div class="background-effects">
+        <div class="stars" id="stars"></div>
+
+        <svg class="dna-helix dna-left" viewBox="0 0 120 600" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path d="M60,0 C110,50 110,100 60,150 C10,200 10,250 60,300 C110,350 110,400 60,450 C10,500 10,550 60,600"/>
+            <path d="M60,0 C10,50 10,100 60,150 C110,200 110,250 60,300 C10,350 10,400 60,450 C110,500 110,550 60,600"/>
+            <line x1="24" y1="40" x2="96" y2="40"/><line x1="24" y1="80" x2="96" y2="80"/>
+            <line x1="24" y1="120" x2="96" y2="120"/><line x1="24" y1="160" x2="96" y2="160"/>
+            <line x1="24" y1="200" x2="96" y2="200"/><line x1="24" y1="240" x2="96" y2="240"/>
+            <line x1="24" y1="280" x2="96" y2="280"/><line x1="24" y1="320" x2="96" y2="320"/>
+            <line x1="24" y1="360" x2="96" y2="360"/><line x1="24" y1="400" x2="96" y2="400"/>
+            <line x1="24" y1="440" x2="96" y2="440"/><line x1="24" y1="480" x2="96" y2="480"/>
+            <line x1="24" y1="520" x2="96" y2="520"/><line x1="24" y1="560" x2="96" y2="560"/>
+        </svg>
+
+        <svg class="dna-helix dna-right" viewBox="0 0 120 600" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path d="M60,0 C110,50 110,100 60,150 C10,200 10,250 60,300 C110,350 110,400 60,450 C10,500 10,550 60,600"/>
+            <path d="M60,0 C10,50 10,100 60,150 C110,200 110,250 60,300 C10,350 10,400 60,450 C110,500 110,550 60,600"/>
+            <line x1="24" y1="40" x2="96" y2="40"/><line x1="24" y1="80" x2="96" y2="80"/>
+            <line x1="24" y1="120" x2="96" y2="120"/><line x1="24" y1="160" x2="96" y2="160"/>
+            <line x1="24" y1="200" x2="96" y2="200"/><line x1="24" y1="240" x2="96" y2="240"/>
+            <line x1="24" y1="280" x2="96" y2="280"/><line x1="24" y1="320" x2="96" y2="320"/>
+            <line x1="24" y1="360" x2="96" y2="360"/><line x1="24" y1="400" x2="96" y2="400"/>
+            <line x1="24" y1="440" x2="96" y2="440"/><line x1="24" y1="480" x2="96" y2="480"/>
+            <line x1="24" y1="520" x2="96" y2="520"/><line x1="24" y1="560" x2="96" y2="560"/>
+        </svg>
+
+        <div class="elementos-container" id="elementos-container"></div>
+    </div>
+
+    <nav class="main-nav">
+        <a href="#inicio" class="nav-link active" data-section="inicio">Início</a>
+        <a href="#musica" class="nav-link" data-section="musica">Nossa Música</a>
+        <a href="#timeline" class="nav-link" data-section="timeline">Linha do Tempo</a>
+        <a href="#galeria" class="nav-link" data-section="galeria">Galeria</a>
+        <a href="#carta" class="nav-link" data-section="carta">Carta</a>
+        <a href="#cartinhas" class="nav-link" data-section="cartinhas">Cartinhas</a>
+    </nav>
+
+    <main>
+
+        <section id="inicio" class="section section-inicio active">
+            <div class="hero">
+                <div class="hero-badge">Feliz Dia dos Namorados ❤️</div>
+                <h1 class="hero-title">
+                    <span class="nome">Guilherme</span>
+                    <span class="coracao">❤️</span>
+                    <span class="nome">Bruna</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Dizem que o amor é só química, dopamina, ocitocina, um coração acelerado.<br>
+                    Mas o que eu sinto por você não cabe em nenhuma fórmula da biologia.
+                </p>
+                <div class="hero-meta">2 meses de nós · 14 de junho de 2026</div>
+                <button class="btn-comecar" onclick="navegarPara('musica')">
+                    Começar nossa história ❤️
+                </button>
+            </div>
+        </section>
+
+        <section id="musica" class="section section-musica">
+            <div class="musica-content">
+                <h2 class="section-title">Nossa Música</h2>
+                <div class="album-card">
+                    <div class="album-cover">
+                        <div class="vinyl">
+                            <div class="vinyl-center">❤️</div>
+                        </div>
+                        <p class="album-name">Diga Sim Para Mim</p>
+                    </div>
+                    <h3 class="musica-titulo">Diga Sim Para Mim</h3>
+                    <p class="musica-info">Nossa canção · 2026</p>
+                    <p class="musica-letra">
+                        "A música que toca quando eu penso em você,<br>
+                        a melodia da nossa história,<br>
+                        o som do meu sim para sempre ser seu."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="timeline" class="section section-timeline">
+            <div class="timeline-content">
+                <p class="contador" id="contador">
+                    Estamos juntos há <span id="contador-texto">carregando...</span>
+                </p>
+                <h2 class="section-title">Nossa Linha do Tempo</h2>
+
+                <div class="timeline">
+                    <div class="timeline-line"></div>
+
+                    <div class="timeline-item left">
+                        <div class="timeline-card">
+                            <div class="timeline-date">14 de Abril, 2026</div>
+                            <h3 class="timeline-titulo">O Início de Tudo</h3>
+                            <p class="timeline-texto">
+                                O dia em que duas histórias viraram uma só. Foi como aquela reação
+                                que a gente estuda e nunca esquece: instantânea, inevitável, perfeita.
+                                Minha baixinha chegou na minha vida pra ficar.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item right">
+                        <div class="timeline-card">
+                            <div class="timeline-date">14 de Maio, 2026</div>
+                            <h3 class="timeline-titulo">Primeiro Mês</h3>
+                            <p class="timeline-texto">
+                                Um mês e eu já tinha decorado o seu sorriso como quem decora a
+                                tabela periódica: elemento por elemento, sem nunca enjoar. Cada
+                                "bom dia" virou o melhor experimento dos meus dias.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item left">
+                        <div class="timeline-card destaque">
+                            <div class="timeline-date">14 de Junho, 2026 · Dia dos Namorados</div>
+                            <h3 class="timeline-titulo">2 Meses de Nós ❤️</h3>
+                            <p class="timeline-texto">
+                                Dois meses e um Dia dos Namorados pra chamar de nosso. Hoje eu te
+                                entrego este pedacinho da nossa história, pra você lembrar que, de
+                                toda a biologia que existe nesse mundo, você é a minha matéria
+                                favorita. Feliz Dia dos Namorados, baixinha.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="section section-galeria">
+            <div class="galeria-content">
+                <h2 class="section-title">Galeria de Momentos</h2>
+                <p class="galeria-subtitle">Cada foto, uma lembrança. Cada lembrança, um pedacinho do nosso amor.</p>
+
+                <div class="filtros">
+                    <button class="filtro-btn active" data-filtro="todos">Todos</button>
+                    <button class="filtro-btn" data-filtro="chamadas">Chamadas</button>
+                    <button class="filtro-btn" data-filtro="juntos">Juntos</button>
+                    <button class="filtro-btn" data-filtro="baixinha">Minha Baixinha</button>
+                </div>
+
+                <div class="galeria-grid" id="galeria-grid">
+                    <div class="foto-item" data-categoria="chamadas">
+                        <img src="chamada1.jpeg" alt="Chamada de vídeo">
+                        <div class="foto-overlay">Sorrisos à distância</div>
+                    </div>
+                    <div class="foto-item" data-categoria="chamadas">
+                        <img src="chamada2.jpeg" alt="Chamada de vídeo">
+                        <div class="foto-overlay">Bom dia, baixinha</div>
+                    </div>
+                    <div class="foto-item" data-categoria="chamadas">
+                        <img src="chamada4.jpeg" alt="Chamada de vídeo">
+                        <div class="foto-overlay">Risadas que curam</div>
+                    </div>
+                    <div class="foto-item" data-categoria="chamadas">
+                        <img src="chamda8.jpeg" alt="Chamada de vídeo">
+                        <div class="foto-overlay">Café da manhã juntos</div>
+                    </div>
+                    <div class="foto-item" data-categoria="chamadas">
+                        <img src="chamda3.jpeg" alt="Chamada de vídeo">
+                        <div class="foto-overlay">Momentos especiais</div>
+                    </div>
+                    <div class="foto-item" data-categoria="chamadas">
+                        <img src="chamda5.jpeg" alt="Chamada de vídeo">
+                        <div class="foto-overlay">Você é luz</div>
+                    </div>
+                    <div class="foto-item" data-categoria="chamadas">
+                        <img src="chamada6.jpeg" alt="Chamada de vídeo">
+                        <div class="foto-overlay">Meu sorriso favorito</div>
+                    </div>
+                    <div class="foto-item" data-categoria="chamadas">
+                        <img src="chamada7.jpeg" alt="Chamada de vídeo">
+                        <div class="foto-overlay">Saudades infinitas</div>
+                    </div>
+
+                    <div class="foto-item" data-categoria="juntos">
+                        <img src="juntos1.jpeg" alt="Nós dois">
+                        <div class="foto-overlay">Nossos momentos</div>
+                    </div>
+                    <div class="foto-item" data-categoria="juntos">
+                        <img src="juntos2.jpeg" alt="Nós dois">
+                        <div class="foto-overlay">Lado a lado</div>
+                    </div>
+                    <div class="foto-item" data-categoria="juntos">
+                        <img src="juntos3.jpeg" alt="Nós dois">
+                        <div class="foto-overlay">Para sempre</div>
+                    </div>
+
+                    <div class="foto-item" data-categoria="baixinha">
+                        <img src="baixinha1.jpeg" alt="Minha baixinha">
+                        <div class="foto-overlay">Minha princesa</div>
+                    </div>
+                    <div class="foto-item" data-categoria="baixinha">
+                        <img src="baixinha2.jpeg" alt="Minha baixinha">
+                        <div class="foto-overlay">A mulher dos meus sonhos</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="carta" class="section section-carta">
+            <div class="carta-content">
+                <h2 class="section-title">Nosso Infinito Particular</h2>
+                <p class="carta-subtitle">
+                    Uma carta para você, minha baixinha. Leia com calma, leia com o coração.
+                </p>
+
+                <div class="carta-papel">
+                    <p class="carta-saudacao">Minha amada Bruna, minha baixinha,</p>
+
+                    <p>
+                        Hoje a gente completa <strong>2 meses</strong>, e ainda por cima num
+                        Dia dos Namorados, como se o próprio calendário tivesse decidido conspirar
+                        a nosso favor. Dois meses desde que você entrou na minha vida e bagunçou,
+                        do jeito mais lindo, tudo o que eu achava que sabia sobre gostar de alguém.
+                        Eu precisava te dizer isso de um jeito diferente, um jeito que você
+                        pudesse guardar pra sempre. Por isso este site, esta carta, este pedacinho
+                        de eternidade que eu construí pensando em você.
+                    </p>
+
+                    <p>
+                        Sei que a distância é o nosso maior teste. Sei que dói não poder te
+                        abraçar quando você precisa, não poder enxugar suas lágrimas com os meus
+                        dedos, não poder estar fisicamente ao seu lado nos dias bons e nos dias
+                        difíceis. Cada quilômetro entre a gente é uma saudade que se acumula no
+                        peito, é um "queria você aqui" que eu engulo em silêncio quando desligo
+                        a chamada. Eu sei. Eu sinto também.
+                    </p>
+
+                    <p>
+                        Mas eu quero que você saiba, baixinha, e quero que você nunca duvide
+                        disso: <strong>essa distância não me assusta</strong>. Não me cansa. Não
+                        me faz vacilar nem por um segundo. Pelo contrário, cada dia que passa
+                        longe de você é um dia em que eu aprendo, mais ainda, o tamanho do que
+                        eu sinto. Porque amor que resiste à distância não é amor qualquer. É
+                        amor de verdade. É amor escolhido. É amor que vem de Deus.
+                    </p>
+
+                    <p>
+                        Eu te prometo, com tudo o que eu tenho dentro de mim, que vou fazer
+                        <strong>de tudo</strong> para te ver o máximo possível. Vou trabalhar,
+                        vou economizar, vou correr atrás de cada oportunidade, de cada brecha,
+                        de cada chance que me coloque mais perto de você. Cada visita vai ser
+                        comemorada como se fosse a primeira. Cada abraço vai durar o que duas
+                        semanas longe não conseguiram durar. Cada beijo vai carregar todos os
+                        beijos que a saudade não deixou a gente trocar.
+                    </p>
+
+                    <p>
+                        E mais do que isso, eu te prometo um <strong>futuro</strong>. Um futuro
+                        onde a distância vai ser só uma história que a gente conta com nostalgia,
+                        daquelas histórias bonitas que se conta de mão dada no sofá. Um futuro de
+                        mais visitas, mais risadas, mais "finalmente" e bem menos "saudade". Sem
+                        pressa nenhuma, do nosso jeito, no nosso tempo, um capítulo de cada vez.
+                    </p>
+
+                    <p>
+                        <strong>Eu quero você por perto, Bruna.</strong> Não é uma vontade
+                        passageira, não é uma frase bonita pra encher o peito. É uma certeza que
+                        eu carrego desde os primeiros dias. Quero descobrir suas manias, decorar
+                        seus silêncios, rir das suas piadas ruins e ser o seu lugar seguro. Dizem
+                        que somos só células e impulsos elétricos, mas eu juro que tem alguma
+                        coisa em você que a ciência ainda não conseguiu explicar.
+                    </p>
+
+                    <p>
+                        E todas as noites, antes de dormir, eu agradeço a Deus por ter cruzado
+                        o seu caminho com o meu. Não foi sorte, não foi acaso, não foi
+                        coincidência, foi a coisa mais certa que já me aconteceu. De toda a
+                        imensidão desse mundo, foi <strong>você</strong> que o meu coração
+                        escolheu. E escolhe de novo, todo santo dia.
+                    </p>
+
+                    <p>
+                        Você é minha melhor amiga, minha confidente, minha companheira, o meu
+                        cantinho de paz depois de um dia cansado. Você é o sorriso que aparece
+                        sem motivo no meio do meu trabalho. É a mensagem que eu releio sorrindo
+                        feito bobo. É a pessoa em quem eu penso primeiro quando algo bom acontece
+                        e também quando algo dá errado.
+                    </p>
+
+                    <p>
+                        Baixinha, obrigado. Obrigado por ter dito sim pra mim. Obrigado por
+                        aguentar a distância comigo. Obrigado por escolher a gente todos os dias.
+                        Obrigado por ser exatamente quem você é, essa mulher forte, doce,
+                        engraçada, inteligente e completamente apaixonada pela vida (e pela
+                        biologia), que faz o meu coração transbordar.
+                    </p>
+
+                    <p>
+                        Que venham 2, 20, 200 meses. Que venha a vida inteira. Que venham as
+                        viagens, as conquistas, os perrengues, os cabelos brancos de tanto a
+                        gente rir junto. Que venha tudo o que a vida tem reservado pra nós. Eu
+                        estou aqui. Eu te escolho. Eu te amo.
+                    </p>
+
+                    <p class="carta-final">
+                        <strong>Feliz Dia dos Namorados e feliz 2 meses, minha baixinha.</strong><br>
+                        Te amo mais do que as palavras (e do que qualquer fórmula) conseguem expressar.<br><br>
+                        Para sempre seu,<br>
+                        <span class="assinatura">Guilherme ❤️</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="cartinhas" class="section section-cartinhas">
+            <div class="cartinhas-content">
+                <h2 class="section-title">Cartinhas de Conforto</h2>
+                <p class="cartinhas-subtitle">
+                    Guardei algumas cartinhas pra você, baixinha. Abra a que combina com o que
+                    você está sentindo agora, é como se eu estivesse aí, do seu lado.
+                </p>
+
+                <div class="cartinhas-grid">
+                    <button class="cartinha-card" type="button" data-cartinha="triste">
+                        <span class="cartinha-icone">🌧️</span>
+                        <span class="cartinha-abra">Abra quando...</span>
+                        <h3 class="cartinha-card-titulo">você estiver triste</h3>
+                        <p class="cartinha-tagline">Pra lembrar que a sua tristeza também é minha de carregar.</p>
+                        <span class="cartinha-selo">Ler cartinha ❤</span>
+                    </button>
+
+                    <button class="cartinha-card" type="button" data-cartinha="sono">
+                        <span class="cartinha-icone">🌙</span>
+                        <span class="cartinha-abra">Abra quando...</span>
+                        <h3 class="cartinha-card-titulo">não conseguir dormir</h3>
+                        <p class="cartinha-tagline">Pra te fazer companhia no silêncio da madrugada.</p>
+                        <span class="cartinha-selo">Ler cartinha ❤</span>
+                    </button>
+
+                    <button class="cartinha-card" type="button" data-cartinha="fome">
+                        <span class="cartinha-icone">🍓</span>
+                        <span class="cartinha-abra">Abra quando...</span>
+                        <h3 class="cartinha-card-titulo">não estiver com fome</h3>
+                        <p class="cartinha-tagline">Porque cuidar de você, mesmo de longe, é coisa minha.</p>
+                        <span class="cartinha-selo">Ler cartinha ❤</span>
+                    </button>
+
+                    <button class="cartinha-card" type="button" data-cartinha="desmotivada">
+                        <span class="cartinha-icone">🔥</span>
+                        <span class="cartinha-abra">Abra quando...</span>
+                        <h3 class="cartinha-card-titulo">se sentir desmotivada</h3>
+                        <p class="cartinha-tagline">Pra você enxergar a força que eu enxergo em você.</p>
+                        <span class="cartinha-selo">Ler cartinha ❤</span>
+                    </button>
+
+                    <button class="cartinha-card" type="button" data-cartinha="feliz">
+                        <span class="cartinha-icone">☀️</span>
+                        <span class="cartinha-abra">Abra quando...</span>
+                        <h3 class="cartinha-card-titulo">você estiver feliz</h3>
+                        <p class="cartinha-tagline">Porque a sua alegria é o meu lugar preferido do mundo.</p>
+                        <span class="cartinha-selo">Ler cartinha ❤</span>
+                    </button>
+
+                    <button class="cartinha-card" type="button" data-cartinha="saudades">
+                        <span class="cartinha-icone">💌</span>
+                        <span class="cartinha-abra">Abra quando...</span>
+                        <h3 class="cartinha-card-titulo">estiver com saudades</h3>
+                        <p class="cartinha-tagline">Porque saudade é só amor esperando a hora de chegar.</p>
+                        <span class="cartinha-selo">Ler cartinha ❤</span>
+                    </button>
+
+                    <button class="cartinha-card" type="button" data-cartinha="medo">
+                        <span class="cartinha-icone">🛡️</span>
+                        <span class="cartinha-abra">Abra quando...</span>
+                        <h3 class="cartinha-card-titulo">você estiver com medo</h3>
+                        <p class="cartinha-tagline">Pra você lembrar que não enfrenta nada sozinha.</p>
+                        <span class="cartinha-selo">Ler cartinha ❤</span>
+                    </button>
+
+                    <button class="cartinha-card" type="button" data-cartinha="futuro">
+                        <span class="cartinha-icone">🌅</span>
+                        <span class="cartinha-abra">Abra quando...</span>
+                        <h3 class="cartinha-card-titulo">tiver medo do nosso futuro</h3>
+                        <p class="cartinha-tagline">Pra espantar qualquer dúvida sobre o nosso amanhã.</p>
+                        <span class="cartinha-selo">Ler cartinha ❤</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="cartinhas-templates" hidden>
+
+                <article class="cartinha-full" id="carta-triste">
+                    <span class="cartinha-full-icone">🌧️</span>
+                    <p class="cartinha-full-abra">Abra quando você estiver triste</p>
+                    <p class="cartinha-full-saudacao">Minha baixinha,</p>
+                    <p>
+                        Se você abriu esta cartinha, é porque tem alguma coisa pesada aí dentro, e a
+                        primeira coisa que eu quero te dizer é: <strong>tá tudo bem não estar bem</strong>.
+                        Você não precisa ser forte agora, não precisa sorrir pra ninguém nem fingir que o
+                        dia foi bom. Pode chorar, pode desabafar, pode só respirar. Eu tô aqui, mesmo que
+                        entre a gente exista uma tela e alguns quilômetros.
+                    </p>
+                    <p>
+                        Eu sei que a parte mais difícil da distância é justamente essa: quando você fica
+                        triste, eu queria poder te abraçar de verdade, encostar o seu rosto no meu peito e
+                        ficar ali, quietinho, até a tristeza passar. Como ainda não dá, deixei estas
+                        palavras pra fazer as vezes desse abraço. Lê devagar e imagina que é a minha voz no
+                        seu ouvido: você não está sozinha. Nunca esteve, desde o dia em que a gente se escolheu.
+                    </p>
+                    <p>
+                        Sentimento, baixinha, é que nem aquelas reações que você estuda: nenhuma dura pra
+                        sempre, toda hora chega num ponto de equilíbrio. Esse aperto no peito vai passar,
+                        não porque eu mandei, mas porque tristeza nenhuma é eterna. Só uma coisa em mim é
+                        eterna, e é o que eu sinto por você, que não obedece a lei nenhuma da física.
+                    </p>
+                    <p>
+                        Então me liga. Me manda mensagem. Não importa a hora. Eu prefiro mil vezes te ver
+                        chorando numa chamada do que te imaginar chorando sozinha do outro lado. A gente
+                        divide tudo, lembra? Inclusive os dias ruins. Tristeza dividida comigo vira metade
+                        do peso. E quando passar, porque vai passar, eu vou estar aqui do mesmo jeito, com
+                        orgulho de você por ter aguentado mais um dia difícil. Deus não te trouxe até aqui
+                        pra te soltar agora. E nem eu.
+                    </p>
+                    <p class="cartinha-full-final">
+                        Te amo na alegria e também na tristeza,<br>
+                        <span class="cartinha-assinatura">Guilherme ❤️</span>
+                    </p>
+                </article>
+
+                <article class="cartinha-full" id="carta-sono">
+                    <span class="cartinha-full-icone">🌙</span>
+                    <p class="cartinha-full-abra">Abra quando não conseguir dormir</p>
+                    <p class="cartinha-full-saudacao">Minha baixinha,</p>
+                    <p>
+                        Então o sono fugiu hoje, né? Eu conheço bem essas madrugadas em que a cabeça não
+                        desliga, os pensamentos giram e o teto vira cinema. Vem comigo: respira fundo... e
+                        solta devagar. De novo, mais devagar. Pronto. Agora a gente atravessa essa noite
+                        junto, mesmo que eu esteja dormindo do outro lado da distância.
+                    </p>
+                    <p>
+                        Fecha os olhos e imagina que eu tô aí do seu lado: o meu braço por baixo do seu
+                        pescoço, a minha mão fazendo aquele carinho de leve no seu cabelo, a minha respiração
+                        no mesmo ritmo que a sua. Imagina que, a cada vez que você solta o ar, uma
+                        preocupação vai junto. Você está segura. Você é amada. Não tem nada que precise ser
+                        resolvido agora, madrugada não é hora de carregar o mundo, é hora de descansar.
+                    </p>
+                    <p>
+                        Sabe o que eu faço quando o sono não vem? Eu penso em você. Reconstruo o seu sorriso
+                        de memória, lembro do som da sua risada, releio as nossas conversas, e o coração
+                        desacelera. Faz isso também: pensa na gente, nos nossos planos, no dia em que essa
+                        distância vai acabar e eu vou poder te ver dormindo de pertinho (e roubar a coberta,
+                        provavelmente).
+                    </p>
+                    <p>
+                        Se quiser, me manda mensagem. Se eu estiver acordado, atendo na hora. Se eu estiver
+                        dormindo, vou acordar com a sua mensagem e sorrir, sabendo que mesmo de longe a gente
+                        se procura. Agora deita, cobre os ombros, larga o celular de lado. Eu vou estar no
+                        seu primeiro pensamento quando você acordar.
+                    </p>
+                    <p class="cartinha-full-final">
+                        Velando o seu sono, mesmo de longe,<br>
+                        <span class="cartinha-assinatura">Guilherme ❤️</span>
+                    </p>
+                </article>
+
+                <article class="cartinha-full" id="carta-fome">
+                    <span class="cartinha-full-icone">🍓</span>
+                    <p class="cartinha-full-abra">Abra quando não estiver com fome</p>
+                    <p class="cartinha-full-saudacao">Minha baixinha,</p>
+                    <p>
+                        Eu sei que tem dias em que a fome simplesmente some, às vezes é a ansiedade, às
+                        vezes é a tristeza que aperta, às vezes é a correria. Mas eu preciso te pedir uma
+                        coisa, com todo o carinho do mundo: <strong>come alguma coisinha pra mim</strong>.
+                        Não precisa ser muito, não precisa ser o prato cheio. Mas o seu corpo, esse corpo
+                        que eu amo e que abriga a pessoa mais importante da minha vida, precisa de combustível.
+                    </p>
+                    <p>
+                        Pensa comigo do jeito que você entende melhor que ninguém: cada célula sua depende de
+                        energia pra funcionar, o seu cérebro queima glicose o tempo todo, o seu coração não
+                        para nem um segundo pra te manter de pé. Quando você não come, é a você inteira que
+                        falta força. E como eu não tô aí do lado pra te fazer um lanche, deixa esta cartinha
+                        fazer esse papel: levanta, pega uma fruta, um pão, um copo de suco, qualquer coisa.
+                        Faz isso por mim.
+                    </p>
+                    <p>
+                        Eu queria tanto poder cozinhar pra você. Te levar um prato na cama, ficar te enchendo
+                        até você rir e dizer "chega, Guilherme". Um dia eu faço isso, anota aí, é promessa.
+                        Mas por enquanto deixa eu cuidar de você através destas palavras e das minhas
+                        mensagens chatas de "já comeu, baixinha?". Não é frescura, é amor preocupado.
+                    </p>
+                    <p>
+                        Manda uma foto do que você comeu, vai. Quero ver. Quero saber que você tá se cuidando
+                        mesmo quando eu não tô olhando, porque a sua saúde é o presente mais importante que
+                        você pode me dar. Eu te quero inteira, forte e bem, pra gente viver tudo o que ainda
+                        falta viver.
+                    </p>
+                    <p class="cartinha-full-final">
+                        Com saudade de te ver, mas pedindo que VOCÊ se cuide,<br>
+                        <span class="cartinha-assinatura">Guilherme ❤️</span>
+                    </p>
+                </article>
+
+                <article class="cartinha-full" id="carta-desmotivada">
+                    <span class="cartinha-full-icone">🔥</span>
+                    <p class="cartinha-full-abra">Abra quando se sentir desmotivada</p>
+                    <p class="cartinha-full-saudacao">Minha baixinha,</p>
+                    <p>
+                        Parou de fazer sentido, né? Aquele cansaço de quem tá remando faz tempo e não vê a
+                        margem chegar. Eu te entendo. Mas deixa eu te lembrar de uma coisa que talvez você
+                        tenha esquecido no meio do desânimo: <strong>você é uma das pessoas mais fortes que
+                        eu conheço</strong>. E eu não tô dizendo isso da boca pra fora, eu vejo. Vejo você
+                        seguir mesmo nos dias difíceis, vejo você sonhar alto, vejo você lutar pelas suas
+                        coisas até quando ninguém aplaude.
+                    </p>
+                    <p>
+                        Lembra da biologia que você ama? Pensa na semente: ela passa dias enterrada no
+                        escuro, sem ver resultado nenhum, parecendo que nada acontece. Mas é exatamente ali,
+                        no escuro, que a raiz mais importante se forma. Você não está parada, baixinha,
+                        você está criando raiz. O que hoje parece desânimo é só a parte da jornada que
+                        ninguém vê, mas que sustenta a árvore inteira que você vai virar. E eu vou estar aqui
+                        pra te ver florescer, batendo palma mais alto que todo mundo.
+                    </p>
+                    <p>
+                        Você não precisa dar conta de tudo hoje. Não precisa ser produtiva, brilhante e
+                        imparável o tempo todo. Descansar também é avançar. Mas não desiste, nunca desiste.
+                        Porque eu acredito em você até quando você não consegue acreditar em si mesma. E se
+                        hoje a sua fé tá baixinha, pega um pouco emprestado da minha: eu tenho fé de sobra em você.
+                    </p>
+                    <p>
+                        E lembra do nosso futuro? Cada esforço seu de hoje é um tijolinho na casa que a gente
+                        vai construir. Cada dia que você insiste é um dia mais perto de mim, da gente, da vida
+                        que a gente merece. Nada do que você faz é à toa. Agora levanta a cabeça, respira, e
+                        dá só o próximo passo. Só o próximo, o resto a gente resolve junto.
+                    </p>
+                    <p class="cartinha-full-final">
+                        Seu maior fã e o seu eterno torcedor,<br>
+                        <span class="cartinha-assinatura">Guilherme ❤️</span>
+                    </p>
+                </article>
+
+                <article class="cartinha-full" id="carta-feliz">
+                    <span class="cartinha-full-icone">☀️</span>
+                    <p class="cartinha-full-abra">Abra quando você estiver feliz</p>
+                    <p class="cartinha-full-saudacao">Minha baixinha,</p>
+                    <p>
+                        Você abriu a cartinha da felicidade?! Aí sim! Deixa eu comemorar com você, mesmo de
+                        longe eu já tô aqui sorrindo feito bobo só de imaginar você feliz. Conta tudo: o que
+                        aconteceu? O que te deixou assim? Porque não existe notícia melhor pra mim do que
+                        saber que o seu dia foi bom, que você riu, que alguma coisa deu certo. <strong>A sua
+                        alegria ilumina o meu dia</strong>, mesmo a quilômetros daqui.
+                    </p>
+                    <p>
+                        E sabe o que é mais lindo? Que você lembrou de mim no seu momento feliz. Que você veio
+                        aqui dividir isso comigo. Isso me faz sentir parte da sua vida de um jeito que
+                        distância nenhuma vai conseguir tirar. É fácil estar junto na tristeza, mas querer o
+                        outro por perto justamente quando tudo tá dando certo, isso é amor do bom. E é o que
+                        a gente tem.
+                    </p>
+                    <p>
+                        Aproveita cada segundo desse sentimento, ouviu? Dança no quarto, canta alto, ri à toa,
+                        faz aquela coisa boba que só você faz. A vida não distribui felicidade todo dia,
+                        então, quando ela chega, a gente abraça com força. E enquanto você gira de alegria aí,
+                        lembra que tem um cara do outro lado torcendo por você, orgulhoso de você,
+                        completamente apaixonado por essa sua alegria contagiante.
+                    </p>
+                    <p>
+                        Guarda esse momento num cantinho da memória. Porque um dia, quando a gente finalmente
+                        acabar com essa distância, vamos poder comemorar os momentos felizes do jeito certo:
+                        abraçados, juntos, sem tela nenhuma no meio. Mal posso esperar pra te ver feliz de
+                        pertinho, e te pegar no colo de tanta alegria. Continua brilhando assim, baixinha;
+                        você fica ainda mais linda feliz.
+                    </p>
+                    <p class="cartinha-full-final">
+                        Comemorando com você, hoje e sempre,<br>
+                        <span class="cartinha-assinatura">Guilherme ❤️</span>
+                    </p>
+                </article>
+
+                <article class="cartinha-full" id="carta-saudades">
+                    <span class="cartinha-full-icone">💌</span>
+                    <p class="cartinha-full-abra">Abra quando estiver com saudades</p>
+                    <p class="cartinha-full-saudacao">Minha baixinha,</p>
+                    <p>
+                        Tá com saudade? Que bom, não, sério, que bom. Porque saudade é a prova viva de que o
+                        que a gente tem é grande demais pra caber na distância. Ninguém sente falta do que não
+                        importa. Se dói, é porque é real, é porque é amor de verdade. E pode saber:
+                        <strong>eu também tô morrendo de saudade de você</strong>, neste exato segundo, do
+                        seu jeito, da sua voz, do seu cheiro que eu juro que ainda lembro.
+                    </p>
+                    <p>
+                        A distância tem dessas: ela transforma coisa simples em sonho. Um abraço vira luxo. Um
+                        "bom dia" na mesma cama vira plano de futuro. Andar de mãos dadas na rua vira a coisa
+                        mais romântica do mundo. Mas sabe o que eu descobri? Que sentir tanto a sua falta só me
+                        mostra o tamanho da sorte que eu tenho de ter você. A saudade é o preço do privilégio
+                        de te amar, e eu pago esse preço todo dia, com orgulho.
+                    </p>
+                    <p>
+                        Fecha os olhos comigo e lembra da última vez que a gente se falou rindo até tarde, ou
+                        da última vez que se viu. Lembra de como foi bom. Agora segura essa sensação no peito e
+                        transforma a saudade em combustível: cada dia de saudade é um dia a menos pra te ver de
+                        novo. A gente não está longe pra sempre, está longe por enquanto. E "por enquanto" tem
+                        prazo pra acabar, mesmo que a gente ainda não saiba a data.
+                    </p>
+                    <p>
+                        Me chama no vídeo, baixinha. Vamos matar essa saudade do jeito que dá hoje: com a tela,
+                        com a voz, com as risadas que atravessam quilômetros. E eu prometo, de novo e de novo,
+                        que vou fazer de tudo pra encurtar essa distância, pra que um dia a saudade seja só a
+                        lembrança de um tempo em que a gente se amou de longe e mesmo assim venceu.
+                    </p>
+                    <p class="cartinha-full-final">
+                        Contando os dias pra te abraçar de verdade,<br>
+                        <span class="cartinha-assinatura">Guilherme ❤️</span>
+                    </p>
+                </article>
+
+                <article class="cartinha-full" id="carta-medo">
+                    <span class="cartinha-full-icone">🛡️</span>
+                    <p class="cartinha-full-abra">Abra quando você estiver com medo</p>
+                    <p class="cartinha-full-saudacao">Minha baixinha,</p>
+                    <p>
+                        Tá com medo. Respira. Vem cá, encosta a cabeça (imagina que é no meu ombro) e me
+                        escuta: medo todo mundo sente, até os mais corajosos. Sentir medo não te faz fraca,
+                        te faz humana. E você <strong>não precisa enfrentar nada disso sozinha</strong>. Eu
+                        sei que não tô aí pra segurar a sua mão fisicamente, mas eu tô aqui, inteiro, do seu
+                        lado, de todas as formas que eu consigo estar.
+                    </p>
+                    <p>
+                        Seja lá o que estiver te assustando, um problema, uma decisão, uma incerteza, um
+                        pensamento que veio do nada e cresceu, a gente divide. Me conta, coloca pra fora.
+                        Muitas vezes o medo perde metade da força só de ser dito em voz alta pra alguém que te
+                        ama. E eu te amo, eu escuto, e eu não vou a lugar nenhum. Pode jogar em mim o que tá te
+                        assombrando: ombro e ouvido seus, a qualquer hora do dia ou da noite.
+                    </p>
+                    <p>
+                        Sabe, o seu corpo é programado pra sentir medo, é a adrenalina, o coração dispara, o
+                        instinto grita "perigo". É biologia pura, é ancestral, serve pra te proteger. Mas nem
+                        todo medo é um perigo real; às vezes é só a mente tentando te defender de algo que
+                        ainda nem chegou. Então respira e se pergunta: isso é um perigo de verdade, agora,
+                        neste segundo? Quase sempre a resposta é não. E mesmo quando for, você é mais capaz do
+                        que o medo te faz acreditar. Você já superou 100% dos seus piores dias até hoje. O
+                        histórico tá todo a seu favor.
+                    </p>
+                    <p>
+                        E tem mais: você não está sozinha nem espiritualmente. Eu acredito que Deus cuida de
+                        você, que te segura quando eu não alcanço, que coloca paz onde a minha voz não chega.
+                        Quando o medo apertar de madrugada e eu estiver dormindo, fala com Ele, e fala comigo
+                        de manhã. A gente forma um time, baixinha: você, eu e a fé. É time que não perde. Eu
+                        não vou soltar a sua mão, nem que seja por chamada, por mensagem ou por estas palavras
+                        guardadas.
+                    </p>
+                    <p class="cartinha-full-final">
+                        Seu escudo, mesmo de longe,<br>
+                        <span class="cartinha-assinatura">Guilherme ❤️</span>
+                    </p>
+                </article>
+
+                <article class="cartinha-full" id="carta-futuro">
+                    <span class="cartinha-full-icone">🌅</span>
+                    <p class="cartinha-full-abra">Abra quando tiver medo do nosso futuro</p>
+                    <p class="cartinha-full-saudacao">Minha baixinha,</p>
+                    <p>
+                        Se o medo que apertou foi o medo do <em>nosso</em> futuro, o "será que vai dar
+                        certo?", o "será que a distância vence a gente?", o "e se um dia isso acabar?", então
+                        presta atenção dobrada nesta cartinha, porque ela é a mais importante de todas. Eu
+                        escrevi exatamente pra esse momento de dúvida, pra ser a minha voz firme quando a sua
+                        cabeça tentar te convencer do contrário.
+                    </p>
+                    <p>
+                        Escuta bem: <strong>eu escolho você</strong>. Não escolhi só uma vez, lá no começo,
+                        eu escolho de novo todo santo dia, de olhos bem abertos, sabendo da distância, sabendo
+                        das dificuldades, sabendo que não é o caminho mais fácil. E é justamente por isso que
+                        vale: não é um amor de conveniência, de quem fica porque dá. É um amor de decisão, de
+                        quem fica porque quer. Eu não tô aqui por acaso, baixinha. Tô aqui por escolha, e vou
+                        continuar escolhendo.
+                    </p>
+                    <p>
+                        A distância de hoje não é o retrato do nosso futuro; é só o capítulo difícil de uma
+                        história que ainda vai ter muitos capítulos lindos. Eu já te prometi e prometo de novo:
+                        vou fazer de tudo pra te ver o máximo possível, vou trabalhar, vou correr atrás, vou
+                        encurtar cada quilômetro que der pra encurtar. E um dia, sem pressa, no nosso tempo,
+                        essa distância vai virar passado. Vai virar aquela história que a gente conta de mãos
+                        dadas no sofá: "lembra quando a gente namorava de longe e mesmo assim deu certo?". Vai
+                        dar certo porque a gente vai <em>fazer</em> dar.
+                    </p>
+                    <p>
+                        Eu não consigo prometer que vai ser tudo perfeito, ninguém pode, seria mentira. Mas
+                        posso prometer o que importa: que eu vou estar do seu lado nas tentativas, nos
+                        perrengues, nos altos e baixos; que eu não vou desistir de nós no primeiro vento
+                        contrário; que o meu compromisso com a gente é sério, de verdade, pra valer. Medo de
+                        futuro todo mundo tem, mas eu prefiro mil vezes ter medo ao seu lado do que ter
+                        qualquer certeza sem você.
+                    </p>
+                    <p>
+                        E sobre o "e se acabar?": baixinha, eu não construí um site inteiro, não escrevi todas
+                        estas cartinhas, não fico contando os dias e os quilômetros, pra isso ser passageiro. A
+                        gente não atravessa tudo o que atravessa por um amor pequeno. Eu te quero no meu
+                        futuro, nos meus planos, na minha rotina, nos meus domingos, nos meus cabelos brancos.
+                        Respira, meu amor: o nosso futuro está em boas mãos, nas nossas e nas de Deus. Não
+                        tenha medo de uma coisa que eu quero tanto quanto você. A gente vai dar certo. Eu
+                        prometo cuidar disso com você, todos os dias.
+                    </p>
+                    <p class="cartinha-full-final">
+                        Pra sempre e pra valer, seu,<br>
+                        <span class="cartinha-assinatura">Guilherme ❤️</span>
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <div class="cartinha-modal" id="cartinha-modal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="cartinha-modal-overlay" data-fechar></div>
+        <div class="cartinha-modal-papel">
+            <button class="cartinha-fechar" type="button" data-fechar aria-label="Fechar cartinha">✕</button>
+            <div class="cartinha-modal-conteudo" id="cartinha-modal-conteudo"></div>
+        </div>
+    </div>
+
+    <script src="amor.js"></script>
+</body>
+</html>
